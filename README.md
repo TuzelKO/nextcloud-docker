@@ -1,7 +1,12 @@
 # Nextcloud Docker
 
-[![Docker Pulls](https://img.shields.io/docker/pulls/tuzelko/nextcloud)](https://hub.docker.com/r/tuzelko/nextcloud)
+[![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![Security Scan](https://github.com/TuzelKO/nextcloud-docker/actions/workflows/scan.yaml/badge.svg)](https://github.com/TuzelKO/nextcloud-docker/actions/workflows/scan.yaml)
+[![Release](https://github.com/TuzelKO/nextcloud-docker/actions/workflows/release.yaml/badge.svg)](https://github.com/TuzelKO/nextcloud-docker/actions/workflows/release.yaml)
+[![PHP](https://img.shields.io/badge/PHP-8.5-777BB4?logo=php&logoColor=white)](https://www.php.net/)
+[![NGINX Unit](https://img.shields.io/badge/runtime-NGINX_Unit-009639?logo=nginx&logoColor=white)](https://unit.nginx.org/)
 [![License](https://img.shields.io/github/license/tuzelko/nextcloud-docker)](LICENSE)
+[![Docker Pulls](https://img.shields.io/docker/pulls/tuzelko/nextcloud)](https://hub.docker.com/r/tuzelko/nextcloud)
 
 A Docker solution for self-hosting [Nextcloud](https://nextcloud.com/) — a private cloud platform for file storage, sharing, and collaboration. Built on Alpine Linux with PHP and NGINX Unit, configured entirely through environment variables.
 
