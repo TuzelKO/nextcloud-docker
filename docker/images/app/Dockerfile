@@ -1,6 +1,6 @@
 # Nextcloud docker image
 # Based on Alpine Linux
-FROM alpine:3.23
+FROM alpine:3.24
 
 # Maintainer
 LABEL maintainer="Eugene Frost"
@@ -23,8 +23,8 @@ RUN apk update && apk upgrade && apk add \
         py3-setuptools \
         ca-certificates \
         supervisor \
-        unit \
-        unit-php${PHP_VERSION} \
+        freeunit \
+        freeunit-php${PHP_VERSION} \
         php${PHP_VERSION} \
         php${PHP_VERSION}-bcmath \
         php${PHP_VERSION}-cli \
@@ -68,9 +68,6 @@ RUN apk update && apk upgrade && apk add \
         php${PHP_VERSION}-zip \
     && rm -rf /var/cache/apk/*
 
-
-# Create php symbolic link
-RUN ln -s /usr/bin/php${PHP_VERSION} /usr/bin/php
 
 # Set environments
 ENV LANG=ru_RU.UTF-8
