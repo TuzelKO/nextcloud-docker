@@ -15,6 +15,7 @@ RUN addgroup -g ${USER_GID} app && adduser -D -h /home/app -s /bin/sh -u ${USER_
 
 # Install software
 RUN apk update && apk upgrade && apk add \
+        jemalloc \
         musl-locales \
         musl-locales-lang \
         git \
@@ -70,6 +71,7 @@ RUN apk update && apk upgrade && apk add \
 
 
 # Set environments
+ENV LD_PRELOAD=/usr/lib/libjemalloc.so.2
 ENV LANG=ru_RU.UTF-8
 ENV LC_ALL=ru_RU.UTF-8
 
