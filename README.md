@@ -3,7 +3,7 @@
 [![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 [![Security Scan](https://github.com/TuzelKO/nextcloud-docker/actions/workflows/scan.yaml/badge.svg)](https://github.com/TuzelKO/nextcloud-docker/actions/workflows/scan.yaml)
 [![Release](https://github.com/TuzelKO/nextcloud-docker/actions/workflows/release.yaml/badge.svg)](https://github.com/TuzelKO/nextcloud-docker/actions/workflows/release.yaml)
-[![Alpine Linux](https://img.shields.io/badge/Alpine_Linux-3.24-0D597F?logo=alpinelinux&logoColor=white)](https://alpinelinux.org/)
+[![Alpine Linux](https://img.shields.io/badge/Alpine_Linux-3.25-0D597F?logo=alpinelinux&logoColor=white)](https://alpinelinux.org/)
 [![PHP](https://img.shields.io/badge/PHP-8.5-777BB4?logo=php&logoColor=white)](https://www.php.net/)
 [![FreeUnit](https://img.shields.io/badge/runtime-FreeUnit-009639)](https://github.com/freeunitorg/freeunit)
 [![License](https://img.shields.io/github/license/tuzelko/nextcloud-docker)](LICENSE)
