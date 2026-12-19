@@ -1,6 +1,6 @@
 # Nextcloud docker image
 # Based on Alpine Linux
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Maintainer
 LABEL maintainer="Eugene Frost"
